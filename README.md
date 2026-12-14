@@ -15,6 +15,10 @@ Throughout the Computer Science program, I learned technical skills in data stru
 
 I was able to apply the knowledge I gained from these courses and make three enhancements to my inventory app that I made in CS 360 Mobile Architecture and Programming. For the first enhancement, I focused on software engineering and design by making the inventory interface better and turn it into a dynamic and scrollable interface. For the second enhancement, I used the knowledge I gained in data structures and algorithms by adding a search and sort feature. For the third enhancement, I focused on database security by adding password hashing and adding multiple security features like adding a minimum password length when creating an account, adding a certain number of attempts to login, and add a timer for the user to try again after the attempts are used. All three enhancements work together to make the app much more functional, usable, efficient, and secure. These improvements show the technical abilities I gained throughout the program and applied them to an existing software app.
 
+## Code Review
+This video is a code review of my original inventory app and the planned enhancements.
+[Watch Code Review Video](https://youtu.be/844zpc9YRGY)
+
 
 ## Original Artifact
 The original artifact is an inventory app developed in CS 360 Mobile Architecture and Programming using Java, Android Studio, and SQLite.
